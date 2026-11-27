@@ -7,6 +7,7 @@ App(
     entry_point="flip_eread_app",
     stack_size=4 * 1024,
     fap_author="Daniel Baker",
+    fap_version="1.2",
     fap_weburl="https://www.daniebker.co.uk/projects/flipper-zero-ereader/",
     fap_category="Tools",
     fap_icon="flip_eread.png",  # 10x10 1-bit PNG
